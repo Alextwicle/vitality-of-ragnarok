@@ -1,0 +1,27 @@
+-Plans-
+All of the plans for 0.1 (aka the crap I gotta get moving and start doing) in a nice little autistic-ally organized file
+
+## Weapons
+Changes to weapons I gotta do
+### Melee
+- Ore-Spears need to be true melee
+### Summoner
+### Ranger
+### Mage
+
+## Armor
+- Metalsmith armor will be re-tiered to post-eoc as it is a mining armor upgrade
+
+## Mobs (NPCs)
+### Hostiles
+- Weaknesses will be given to all hostile mobs, based on what they should be weak to (with MoR DLC)
+
+## Bosses
+Changes to bosses
+### Relics
+All bosses need infernal relics
+### Summoning
+All boss summons need to be made re-usable
+### Tier changes/AI changes
+-Boss AI silly-
+- Most of the vitality bosses will likely be pushed earlier as they moreso respect vanilla powers-caling than cal power-scaling
